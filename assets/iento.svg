@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 690 277" role="img" aria-labelledby="name">
+<title id="name">iENTO Lab. — an aphid on a leaf and a visiting bumblebee</title>
+<g fill="#153d35">
+ <path d="M10 252v-6l9-2q8-1 8-10v-64q0-9-8-10l-9-1v-6l37-9h3v90q0 9 8 10l9 2v6Z"/>
+ <circle cx="38" cy="113" r="15" fill="#d89c37"/>
+ <path transform="translate(-129 0)" d="M213 252v-6l12-2q8-1 8-10V124q0-10-8-11l-12-1v-6h111l2 36h-7l-6-17q-3-10-18-10h-38v57h24q12 0 14-9l3-12h6v51h-6l-3-12q-2-9-14-9h-24v53q0 9 10 9h30q14 0 19-11l9-21h7l-5 41Z"/>
+ <path d="M217 252v-6l11-2q9-1 9-12V126q0-9-9-12l-11-2v-6h43l89 108v-88q0-11-10-12l-13-2v-6h54v6l-11 2q-9 1-9 12v128h-9L248 130v102q0 11 10 12l13 2v6Z"/>
+ <path transform="translate(40 0)" d="M348 106h129l2 42h-7l-6-20q-4-13-15-13h-26v119q0 9 10 10l15 2v6h-75v-6l15-2q10-1 10-10V115h-26q-11 0-15 13l-6 20h-7Z"/>
+ <path fill-rule="evenodd" d="M603 103C649 103 678 135 678 178C678 222 647 255 602 255C558 255 527 224 527 180C527 137 558 103 603 103ZM601 112C569 112 555 141 555 178C555 217 571 246 604 246C636 246 650 216 650 180C650 141 634 112 601 112Z"/>
+</g>
+<g transform="translate(78 2)">
+ <path d="M34 104Q60 54 164 62Q122 110 61 98Q89 80 125 71Q61 82 43 105Z" fill="#6b884b"/>
+ <path d="M37 106Q39 70 7 53Q4 89 37 106Z" fill="#153d35"/>
+ <g transform="translate(89 43) rotate(-17)" stroke="#153d35" stroke-width="3.6" stroke-linecap="round" fill="none">
+  <path d="M-16 5l-17 1-5 14M-5 7l-10 6-1 7M7 6l12 4 5 14M-21-3l-9-10M-16-9l-3-10M25-2q12-9 25-8M22-6q5-13 13-16"/>
+  <path d="M12-6C-4-24-30-15-26 1Q-23 16-7 12Q4 11 12 4Q9 0 12-6Z" fill="#153d35" stroke="none"/>
+  <circle cx="20" cy="0" r="7" stroke="none" fill="#153d35"/>
+ </g>
+</g>
+<path d="M262 80C319 37 405 96 425 56C444 18 372 27 408 67C438 99 476 55 514 56" fill="none" stroke="#8c9f83" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 11"/>
+<g transform="translate(591 65) rotate(17)">
+ <g fill="#f3f5e9" stroke="#153d35" stroke-width="4.4" stroke-linejoin="round">
+ <path d="M-8-12C-43-64-4-69 1-42Q4-30 1-13Z"/>
+ <path d="M-1-12C4-63 54-57 34-32Q24-19 6-12Z"/>
+ </g>
+ <path d="M-9-20C16-28 38-17 42-1L49 2L42 5Q30 29-8 20Q-21 0-9-20Z" fill="#153d35"/>
+ <path d="M2-22Q-7-2 2 22L14 21Q5-1 14-22ZM25-19Q19-1 26 18Q33 14 35 11Q31 1 35-12Z" fill="#d89c37"/>
+ <circle cx="-25" cy="0" r="15" fill="#153d35"/>
+ <path d="M-33-10q-8-13-19-9M-26-10q-1-14-11-19" fill="none" stroke="#153d35" stroke-width="3.6" stroke-linecap="round"/>
+</g>
+</svg>
+
